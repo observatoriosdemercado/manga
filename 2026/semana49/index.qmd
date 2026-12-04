@@ -291,7 +291,8 @@ frase_export_var <- function(cfg) {
 
   txt <- paste0("a **", cfg$nome, "** ", cfg$verbo, " R\\$ ", fmt(preco))
   if (!is.na(cfg$max) && !is.na(cfg$min)) {
-    txt <- paste0(txt, ", variando entre R\\$ ", fmt(cfg$max), " e R\\$ ", fmt(cfg$min))
+    txt <- if (round(cfg$max, 2) == round(cfg$min, 2)) paste0(txt, ", sem variação")
+           else paste0(txt, ", variando entre R\\$ ", fmt(cfg$max), " e R\\$ ", fmt(cfg$min))
   }
   prev <- .exp_w1[[cfg$col]]
   if (length(prev) == 1 && !is.na(prev) && prev != 0) {
