@@ -368,7 +368,7 @@ Em relação aos volumes, em `r strftime(atual, format = "%B")` foram exportadas
 
 Em termos dos valores das exportações, em `r strftime(atual, format = "%B")` foram, aproximadamente, US\$ `r vir(val_ref,0)` milhões. Esse valor é `r ifelse(val_ref>=val_media,"maior","menor")` do que a média histórica (US\$ `r vir(val_media)` milhões), `r ifelse(val_ref>=val_2025,"maior","menor")` do que o valor de `r anoref-1` (US\$ `r vir(val_2025)` milhões) e `r ifelse(val_ref>=val_2024,"maior","menor")` do que o valor de `r anoref-2` (US\$ `r vir(val_2024,0)` milhões).
 
-As exportações se concentraram, principalmente, nas variedades Palmer e Tommy para a Europa. Em relação aos principais destinos, no ano, os maiores compradores foram `r d3$Paises[1]` (`r vir(d3$Participacao[1],2)`%), `r d3$Paises[2]` (`r vir(d3$Participacao[2],2)`%) e `r d3$Paises[3]` (`r vir(d3$Participacao[3],2)`%).
+As exportações se concentraram, principalmente, nas variedades Palmer, Tommy para os Estados Unidos, Keitt e Kent. Em relação aos principais destinos, no ano, os maiores compradores foram `r d3$Paises[1]` (`r vir(d3$Participacao[1],2)`%), `r d3$Paises[2]` (`r vir(d3$Participacao[2],2)`%) e `r d3$Paises[3]` (`r vir(d3$Participacao[3],2)`%).
 
 A principal via de envio foi a marítima (`r vir(pct_maritima,2)`%), com `r vir(pct_fortaleza,2)`% do total despachado pela alfândega de Fortaleza-CE e `r vir(pct_gru,2)`% pelo Aeroporto de Guarulhos-SP.
 
